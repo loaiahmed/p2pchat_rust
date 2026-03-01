@@ -1,7 +1,7 @@
 
-# ring_chat
+# p2pchat_rust
 
-A **ring-topology peer-to-peer chat application** in async Rust.  
+A **hybrid ring-topology peer-to-peer chat application** in async Rust.  
 Ported and improved from a Java/Swing original.
 
 ---
